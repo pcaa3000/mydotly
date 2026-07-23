@@ -1,0 +1,37 @@
+[window]
+padding = { x = 10, y = 10 }
+opacity = 0.60
+decorations = "full"
+blur = true
+option_as_alt = "Both"
+
+[font]
+size = 11.0
+
+[font.normal]
+#family = "JetBrainsMono Nerd Font"
+#family = "IosevkaTerm NF"
+family = "MesloLGS NF"
+style = "Regular"
+
+[general]
+live_config_reload = true
+import = [
+    "~/.config/alacritty/themes/themes/dracula.toml"
+]
+
+[terminal.shell]
+program = "/bin/zsh" # Replace with your shell path (e.g., /bin/bash or /usr/bin/fish)
+args = ["-l", "-c", "tmux attach || tmux"]
+
+[cursor]
+style = "Block"
+blink_interval = 500
+unfocused_hollow = true
+vi_mode_style = "Block"
+
+[env]
+TERM = "xterm-256color"
+
+[hints]
+enabled = []
